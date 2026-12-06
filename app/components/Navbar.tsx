@@ -35,7 +35,7 @@ export default function Navbar() {
           </Link>
 
           {/* 2. NAVIGATION LINKS */}
-          <div className="flex items-center gap-3 sm:gap-6 md:gap-10 text-[11px] sm:text-sm md:text-base font-bold uppercase tracking-normal sm:tracking-wide whitespace-nowrap">
+          <div className="flex items-center gap-2 sm:gap-6 md:gap-10 text-[10.5px] sm:text-sm md:text-base font-bold uppercase tracking-normal sm:tracking-wide whitespace-nowrap">
             <Link 
               href="/" 
               className={`hover:text-white transition-colors ${isActive('/') ? 'text-white' : 'text-gray-300'}`}
@@ -47,7 +47,14 @@ export default function Navbar() {
               href="/sell" 
               className={`hover:text-white transition-colors ${isActive('/sell') ? 'text-white' : 'text-gray-300'}`}
             >
-              Sell With Us
+              Sell<span className="hidden sm:inline"> With Us</span>
+            </Link>
+
+            <Link 
+              href="/inspections" 
+              className={`hover:text-white transition-colors ${isActive('/inspections') ? 'text-white' : 'text-gray-300'}`}
+            >
+              Inspections
             </Link>
 
             <Link 
