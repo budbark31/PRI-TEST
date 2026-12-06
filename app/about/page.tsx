@@ -34,7 +34,7 @@ const teamMembers = [
   },
   {
     name: "Austin",
-    role: "Sales (Part-Time)",
+    role: "Sales",
     bio: `Austin is an accomplished sales professional with a strong foundation in foreman leadership and precision mechanics. With a career built on hands-on expertise and operational insight, he brings a disciplined, results-driven approach to every endeavor. His ability to bridge technical knowledge with client-focused solutions allows him to consistently deliver high-quality outcomes and drive performance. Known for his professionalism, attention to detail, and commitment to excellence, Austin has earned a reputation for reliability and efficiency in fast-paced environments. His leadership background continues to influence his approach, emphasizing accountability, clear communication, and high standards.`,
   },
 ];
